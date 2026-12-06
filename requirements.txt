@@ -4,5 +4,5 @@ charset-normalizer==3.2.0
 jsonschema==4.19.0
 jsonschema-specifications==2023.7.1
 pytest==7.4.2
-requests==2.31.0
+requests==2.33.0
 
